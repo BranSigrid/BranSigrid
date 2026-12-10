@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm Brandon👋
 
 Aspiring Software Developer from Kuching, Sarawak.
 Learning Web development and building projects in public.
