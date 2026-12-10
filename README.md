@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Aspiring Software Developer from Kuching, Sarawak.
+Learning Web development and building projects in public.
 <!--
 **BranSigrid/BranSigrid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
